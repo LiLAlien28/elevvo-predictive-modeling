@@ -1,0 +1,6 @@
+feature_a,feature_b,abs_corr
+feat_032,feat_073,1.0
+feat_044,feat_053,1.0
+feat_029,feat_040,0.9999999999999998
+feat_031,feat_051,0.9999999999999991
+feat_038,feat_039,0.9999999995694123

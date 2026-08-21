@@ -1,0 +1,28 @@
+{
+  "full": {
+    "n_features": 80,
+    "metrics": {
+      "accuracy": 0.774,
+      "f1": 0.7309523809523809,
+      "train_time_sec": 0.8082855119999977,
+      "roc_auc": 0.857435315789262
+    },
+    "train_time_sec": 0.8082855119999977
+  },
+  "reduced": {
+    "n_features": 35,
+    "metrics": {
+      "accuracy": 0.751,
+      "f1": 0.7074030552291422,
+      "train_time_sec": 0.44197348299996975,
+      "roc_auc": 0.8402290945216003
+    },
+    "train_time_sec": 0.44197348299996975
+  },
+  "comparison": {
+    "train_time_reduction_pct": 45.31963316942751,
+    "accuracy_full": 0.774,
+    "accuracy_reduced": 0.751,
+    "accuracy_delta": -0.02300000000000002
+  }
+}
